@@ -1,0 +1,618 @@
+.welcome-area{
+    background-image: url(https://templatemo.com/templates/templatemo_535_softy_pinko/assets/images/banner-bg.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100vh;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.welcome-content{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    display: flex;
+    align-items: center;
+}
+
+.welcome-content a{
+    transition: all 0.2s;
+}
+
+.welcome-content a:hover{
+    background-color: var(--color-purple);
+}
+
+.welcome-content span{
+    font-weight: bold;
+}
+
+.welcome-content-item{
+    text-align: center;
+}
+
+.welcome-content a{
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    padding: 10px 10px;
+    background-color: var(--color-pink);
+    width: 150px;
+    border-radius: 50px;
+}
+
+header{
+    display: flex;
+    justify-content: center;
+}
+
+.header{
+    position: fixed;
+    display: flex;
+    background-color: white;
+    border-radius: 50px;
+    margin-top: 30px;
+    padding: 25px 25px;
+    width: 75vw;
+    align-items: center;
+    box-shadow: 0 2px 48px 0 rgba(0, 0, 0, 0.10);
+    z-index: 10;
+}
+
+.menu{
+    margin-left: 130px;
+}
+
+.menu ul{
+    display: flex;
+    gap: 40px;
+    margin: 0;
+}
+
+.menu ul li{
+    list-style-type: none;
+    display: flex;
+}
+
+.menu ul li a{
+    color: black;
+    text-decoration: none;
+    font-size: 15px;
+    transition: all 0.2s;
+}
+
+.menu ul li:first-child a{
+    color: var(--color-pink);
+}
+
+.menu ul li a:hover{
+    color: var(--color-pink);
+}
+
+.body-1{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.body-1-item{
+    display: flex;
+    margin-top: -180px;
+    gap: 25px;
+    justify-content: center;
+}
+
+.body-1-item a{
+    background-color: white;
+    padding: 15x 15px;
+    border-radius: 20px;
+    color: black;
+    text-decoration: none;
+    width: 350px;
+    text-align: center;
+    padding-top: 30px;
+    box-shadow: 0 2px 48px 0 rgba(0, 0, 0, 0.10);
+    
+}
+
+.body-1-item-icon{
+    background-color: var(--color-purple);
+    display: inline-block;
+    border-radius: 50%;
+    padding: 15px 13px;
+}
+
+.body-1-item-text{
+    padding-top: 30px;
+}
+
+.body-1-item-text p{
+    padding-top: 11px;
+    font-size: 15px;
+    font-weight: 200;
+}
+
+.body-2{
+    width: 100%;
+    
+}
+
+.body-2-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 100px;
+    gap: 250px;
+}
+
+.body-2-content-1{
+    display: flex;
+    gap: 200px;     
+}
+
+.body-2-content-1-text{
+    padding-top: 50px;
+}
+
+.body-2-content-1-text h6{
+    font-size: 25px;
+    padding-bottom: 20px;
+}
+
+.body-2-content-1-text p{
+    font-weight: 250;
+    font-size: 20px;
+}
+
+
+.body-2-content-2{
+    display: flex;
+    gap: 200px;
+    position: relative;
+}
+
+.body-2-content-2-text{
+    padding-top: 50px;
+}
+
+.body-2-content-2-text h6{
+    font-size: 25px;
+    padding-bottom: 20px;
+}
+
+.body-2-content-2-text p{
+    font-weight: 250;
+    font-size: 20px;
+}
+
+.body-2-content-2::before{
+    content: "";                     
+    background-color: gray;
+    height: 0.1px;    
+    width: 900px;
+    position: absolute;
+    top: -100px;
+}
+
+
+.body-3{
+    margin-top: 100px;
+    background-image: linear-gradient(rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0.15)),url(https://templatemo.com/templates/templatemo_535_softy_pinko/assets/images/work-process-bg.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.body-3-text{
+    padding-top: 100px;
+    text-align: center;
+    color: white;
+    gap: 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+.body-3-text p{
+    font-size: 15px;
+}
+
+.body-3-row{
+    padding-left: 180px;
+    padding-right: 180px;
+    margin-top: 50px;
+
+}
+
+.body-3-row a{
+    color: black;
+    text-decoration: none;
+    text-align: center;
+    width: 150px;
+    background-color: white;
+    display: block;
+    padding: 15px 0;
+    border-radius: 25px;
+    position: relative;
+    z-index: 1;
+}
+
+.body-3-row a::before{
+    content: "";
+    position: absolute;
+    background-color: #ffffff;
+    z-index: -1;
+    width: 100%;
+    height: 100%;
+    opacity: 0.15;
+    border-radius: 25px;
+    bottom: -10px;
+    right: -10px;
+}
+
+.body-3-row-text{
+    margin-top: 15px;
+}
+
+.body-4{
+    display: flex;
+    flex-direction: column;
+    margin-top: 100px;
+    align-items: center;
+    width: 100%;
+    height: 80vh;
+}
+
+.body-4-text{
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.body-4-text h5{
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+
+.body-4-row{
+    width: 80%;
+    
+}
+
+.body-4-row-item{
+    box-shadow: 0 2px 48px 0 rgba(0, 0, 0, 0.10);
+    border-radius: 25px;
+    padding: 30px 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 350px;
+    height: 310px;
+}
+
+.body-4-row-text{
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+.body-4-row-end p{
+    margin-top: 20px;
+    font-weight: 500;
+    
+}
+
+.body-4-row-end span{
+    color: var(--color-pink);
+    position: relative;
+    bottom: 13px;
+    font-size: 15px;
+}
+
+.body-5{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    background-color: #F2F2FE;
+    height: 130vh;
+}
+
+.body-5 .body-5-text{
+    text-align: center;
+    margin-top: 100px;
+}
+
+.body-5 .body-5-text h4{
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.body-5 .body-5-text p{
+    margin-bottom: 60px;
+}
+
+.body-5-row{
+    width: 70vw;
+    display: flex;
+    
+}
+
+.body-5-row-item{
+    justify-content: center;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background-color: white;
+    padding: 35px 10px;
+    border-radius: 25px;
+    align-items: center;
+}
+
+.foot{
+    display: flex;
+    flex-direction: column;
+    padding-top: 30px;
+    font-size: 15px;
+    color: gray;
+    gap: 10px;
+    padding-bottom: 20px;
+}
+
+.body-5-row-item .main {
+    background-color: var(--color-purple);
+    width: 90%;
+    border-radius: 20px;
+    color: #ffffff;
+
+    
+    
+}
+
+.body-5-row-item .main p{
+    padding-top: 25px;
+    font-size: 25px;
+}
+
+.body-5-row-item .main span{
+    font-size: 18px;
+}
+
+.special{
+    background-color: var(--color-pink)!important;
+}
+
+.purchase a{
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    background-color: var(--color-purple);
+    border-radius: 25px;
+    font-size: 15px;
+    transition: all 0.2s;
+}
+
+.purchase a:hover{
+    background-color: var(--color-pink);
+}
+
+.body-6{
+    width: 100%;
+    background-image: url(https://templatemo.com/templates/templatemo_535_softy_pinko/assets/images/fun-facts-bg.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: white;
+    height: 50vh;
+}
+
+.body-6-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    gap: 60px;
+    font-size: 30px;
+}
+
+.body-6-content-num h3{
+    font-weight: bold;
+    font-size: 35px;
+}
+
+.body-6-content-num p{
+    font-size: 20px;
+}
+
+.body-7{
+    height: 120vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.body-7-text{
+    margin-top: 100px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.body-7-text p{
+    color: gray;
+    margin-bottom: 60px;
+}
+
+.body-7-row{
+    width: 75vw;
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+.body-7-row-item-pic{
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+.body-7-row-item-pic img{
+    width: 95%;
+    
+}
+
+.body-7-row-item{
+    width: 24vw;
+}
+
+.body-7-row-item-main h6{
+    font-size: large;
+    margin-bottom: 20px;
+}
+
+.body-7-row-item-main p{
+    color: gray;
+    font-size: 13px;
+    margin-bottom: 30px;
+}
+
+.body-7-row-item-end a{
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    background-color: var(--color-purple);
+    border-radius: 25px;
+    transition: all 0.2s;
+    font-weight: 300;
+}
+
+.body-7-row-item-end a:hover{
+    background-color: var(--color-pink);
+}   
+
+.body-8{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    height: 110vh;
+    background-color: #F2F2FE;
+}
+
+.body-8-text{
+    margin-top: 180px;
+    text-align: center;
+}
+
+.body-8-text p{
+    margin-top: 25px;
+    font-size: 15px;
+    color: gray;
+}
+
+.form{
+    display: flex;
+    gap: 50px;
+    margin-top: 50px;
+}
+
+.form-text h4{
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 40px;
+}
+
+.form-text p{
+    color: gray;
+}
+
+.first-form input, .first-form textarea{
+    padding: 10px 20px;
+    border-radius: 25px;
+    border: 1px solid #EEEEEE;
+    width: 100%;
+}
+
+.first-form button{
+    color: white;
+    border: none;
+    background-color: var(--color-purple);
+    border-radius: 25px;
+    padding: 10px 25px;
+    font-size: 12px;
+    transition: all 0.2s;
+}
+
+.first-form button:hover{
+    background-color: var(--color-pink);
+}
+
+.footer{
+    width: 100%;
+    height: 30vh;
+    background-image: linear-gradient(127deg, #a759d1 0%, #8261ee 91%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.footer .footer-icon{
+    margin-top: 90px;
+    display: flex;
+}
+
+.footer .footer-icon i{
+    
+    background-color: white;
+    border-radius: 50%;
+    margin-left: 15px;
+    margin-right: 15px;
+    display: inline-flex;
+    width: 35px;
+    height: 35px;
+    justify-content: center;
+    align-items: center;
+    color: #A05BD7;
+}
+
+.footer-text{
+    padding-top: 30px;
+    font-size: 12px;
+    text-transform: uppercase;
+    color: white;
+    margin: 30px auto 0;
+    border-top: 1px solid white;
+    width: 70%;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

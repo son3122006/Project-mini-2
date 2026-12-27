@@ -1,0 +1,14 @@
+:root{
+    --color-purple: #8261EE;
+    --color-pink: #ff589e;
+}
+
+body{
+    font-family: "Raleway", sans-serif;
+}
+
+::selection{
+    color: white;
+    background-color: var(--color-pink);
+}
+
